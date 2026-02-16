@@ -1,0 +1,3 @@
+sales = {"Phone": 500, "Laptop": 300, "Tablet": 450}
+top_product = max(sales, key=sales.get)
+print(f"Best seller: {top_product} ({sales[top_product]} units)")
